@@ -114,21 +114,14 @@ Persistence:
 - Never drop volumes, tables, or columns without backup and rollback plans.
 - Preserve persistent mount paths and storage layouts.
 - SQLite uses WAL mode — do not disable it.
-- Backup/restore uses SQLite backup API: `npm run backup:sqlite` / `npm run
-  restore:sqlite`
+- Backup/restore uses SQLite backup API: `cd server && npm run backup:sqlite` /
+  `cd server && npm run restore:sqlite`
 
 ---
 
 ## Testing
 
-Before completing any task:
-
-1. Detect project tooling
-2. Validate configuration
-3. Run linting/type checks where available
-4. Run tests where available
-5. Verify services start successfully
-6. Verify no regressions
+Use the checks in "Agent setup and verification" below.
 
 All checks must pass before task completion.
 
@@ -218,16 +211,9 @@ nginx, Traefik):
 
 ---
 
-## Output Expectations
+## Change Summary
 
-When making changes:
-
-- Explain what changed
-- Explain why
-- Identify risks and tradeoffs
-- List affected files
-- List commands run and results
-- Keep explanations concise
+Name any risk or tradeoff, and any check that failed or was not run.
 
 ---
 
